@@ -1,3 +1,1 @@
 Welcome to the LTAW-Practicas wiki!
-
-Esto es texto para la wiki...
