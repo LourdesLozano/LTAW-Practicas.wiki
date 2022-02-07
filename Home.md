@@ -14,6 +14,7 @@
 ## Descripción técnica del equipo
 ## Enlaces
 ## Licencia
+![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/licencia.png)
 
 
 * Texto en negrita y en cursiva
