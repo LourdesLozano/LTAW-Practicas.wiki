@@ -7,17 +7,23 @@
 * [Portada](#Portada)
 * [Breve CV](#Breve-CV) sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * [Descripción técnica del equipo](#Descripción-técnica-del-equipo)
-
-| modelo  | Procesador            | Sistema Operativo | Memoria               | Gráficos                      |
-|---------|-----------------------|-------------------|-----------------------|-------------------------------|
-| MacBook | 1,2 GHz Intel Core m5 | macOS (12.0.1)    | 8 GB 1867 MHz LPDDR3  | Intel HD Graphics 515 1536 MB |
-
-
 * [Enlaces](#Enlaces): Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 * [Licencia](#Licencia): Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 ## Breve CV
+
+* Nombre: Lourdes Lozano Martínez
+* Estudios: Ingeniería en Sistemas Audiovisuales y Multimedia
+
+[https://github.com/LourdesLozano](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/github.png)
+
 ## Descripción técnica del equipo
+
+| Modelo  | Procesador            | Sistema Operativo | Memoria               | Gráficos                      |
+|---------|-----------------------|-------------------|-----------------------|-------------------------------|
+| MacBook | 1,2 GHz Intel Core m5 | macOS (12.0.1)    | 8 GB 1867 MHz LPDDR3  | Intel HD Graphics 515 1536 MB |
+
+
 ## Enlaces
 ## Licencia
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/licencia.png)
