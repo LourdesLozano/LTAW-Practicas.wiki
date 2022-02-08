@@ -1,4 +1,4 @@
-# PRACTICA 0
+# Práctica 0
 
 ## Portada
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/miportada.gif)
