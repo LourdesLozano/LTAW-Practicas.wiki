@@ -11,7 +11,7 @@
 * [Licencia](#Licencia)
 
 ## Breve CV
-
+*Vuelve a [**Contenidos**](#Contenidos)*
 * **Nombre**: *Lourdes Lozano Martínez*
 * **Estudios**: *Ingeniería en Sistemas Audiovisuales y Multimedia*
 * **Mi cuenta GitHub**: 
@@ -19,6 +19,7 @@
 [![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/github.png)](https://github.com/LourdesLozano)
 
 ## Descripción técnica del equipo
+*Vuelve a [**Contenidos**](#Contenidos)*
 
 | Modelo  | Procesador            | Sistema Operativo | Memoria               | Gráficos                      |
 |---------|-----------------------|-------------------|-----------------------|-------------------------------|
@@ -26,6 +27,8 @@
 
 
 ## Enlaces
+*Vuelve a [**Contenidos**](#Contenidos)*
+
 * [Asignatura **LTAW**](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 * [**Calendario académico** URJC](https://www.urjc.es/calendario-academico)
 * [**Tu horario** URJC](https://gestion2.urjc.es/horarios/alumno/login?paso=1)
@@ -33,4 +36,6 @@
 * [**Guías Docentes** URJC](https://gestion3.urjc.es/guiasdocentes/)
 
 ## Licencia
+*Vuelve a [**Contenidos**](#Contenidos)*
+
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/licencia.png)
