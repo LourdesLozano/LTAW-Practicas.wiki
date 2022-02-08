@@ -26,12 +26,11 @@
 
 
 ## Enlaces
-[Asignatura LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
-[Intranet URJC](https://www.urjc.es/intranet-urjc)
+* [Asignatura **LTAW**](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
+* [**Calendario académico** URJC](https://www.urjc.es/calendario-academico)
+* [**Tu horario** URJC](https://gestion2.urjc.es/horarios/alumno/login?paso=1)
+* [**Intranet** URJC](https://www.urjc.es/intranet-urjc)
+* [**Guías Docentes** URJC](https://gestion3.urjc.es/guiasdocentes/)
 
 ## Licencia
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/licencia.png)
-
-
-* Texto en negrita y en cursiva
-* Al menos una tabla
