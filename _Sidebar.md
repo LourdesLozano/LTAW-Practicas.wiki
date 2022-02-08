@@ -1,5 +1,5 @@
-# Página principal
-[¡Mi wiki!](https://github.com/LourdesLozano/LTAW-Practicas/wiki)
+# Mi wiki
+[![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/logo.png)](https://github.com/LourdesLozano/LTAW-Practicas/wiki)
 
 # Prácticas
 
