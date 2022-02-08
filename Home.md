@@ -12,8 +12,9 @@
 
 ## Breve CV
 
-* Nombre: Lourdes Lozano Martínez
-* Estudios: Ingeniería en Sistemas Audiovisuales y Multimedia
+* **Nombre**: *Lourdes Lozano Martínez*
+* **Estudios**: *Ingeniería en Sistemas Audiovisuales y Multimedia*
+* **Mi cuenta GitHub**: 
 
 [![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/github.png)](https://github.com/LourdesLozano)
 
@@ -25,6 +26,9 @@
 
 
 ## Enlaces
+[Asignatura LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
+[Intranet URJC](https://www.urjc.es/intranet-urjc)
+
 ## Licencia
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/licencia.png)
 
