@@ -1,7 +1,7 @@
 # Welcome to the LTAW-Practicas wiki!
 
 ## Portada
-![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/portada.gif)
+![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/miportada.gif)
 
 ## Contenidos
 * [Portada](#Portada)
