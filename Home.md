@@ -1,4 +1,4 @@
-# Welcome to the LTAW-Practicas wiki!
+# PRACTICA 0
 
 ## Portada
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/miportada.gif)
