@@ -15,7 +15,7 @@
 * Nombre: Lourdes Lozano Martínez
 * Estudios: Ingeniería en Sistemas Audiovisuales y Multimedia
 
-![https://github.com/LourdesLozano](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/github.png)
+[![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/github.png)](https://github.com/LourdesLozano)
 
 ## Descripción técnica del equipo
 
