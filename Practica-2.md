@@ -18,3 +18,11 @@
 
 ### Paso 1: Descargamos los archivos de la práctica
 Descargaremos de la tienda que se encuentra en el siguiente enlace [https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P2](https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P2)
+
+### Paso 2: Lanzamos servidor web
+Abrimos un terminal y nos metemos en la carpeta donde se encuentren los archivos de la tienda que previamente hemos descargado. Ahora ejecutamos el siguiente comando: **node tienda.js**
+
+### Paso 3: Abrimos el navegador
+Abrimos un navegador e introducimos la siguiente url con el puerto **9090**, que es el puerto donde está escuchando el servidor: [localhost:9090](http://localhost:9090)
+
+### Paso 4: ¡¡Disfruta de las compras!!
