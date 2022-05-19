@@ -1,1 +1,1 @@
-qqq
+![](https://github.com/LourdesLozano/LTAW-Practicas/blob/main/P0/wiki/p2.png)
