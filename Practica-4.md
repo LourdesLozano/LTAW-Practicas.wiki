@@ -15,6 +15,10 @@
 
 * En la versión básica de la aplicación no hace falta que esté empaquetada. Basta con que arranque al ejecutar npm start
 
+## Mejoras
+* Añadir información de la **arquitectura** y el **directorio**.
+* Añadir **imagen de QR** que lleva a la página.
+
 
 ## Manual de usuario
 
