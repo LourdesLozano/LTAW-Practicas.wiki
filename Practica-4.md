@@ -33,6 +33,10 @@ Mediante los siguientes comandos instalaremos los módulos:
        npm i express
        npm i colors
        npm i electron
+       npm I process
+       npm i ip
+       npm i qrcode
+       npm i qrcode-terminal
 
 ### Paso 3: Lanzamos servidor web
 Abrimos un terminal y nos metemos en la carpeta donde se encuentren los archivos del chat electrón que previamente hemos descargado. Ahora ejecutamos el siguiente comando: **npm start** y se nos abrirá electrón.
