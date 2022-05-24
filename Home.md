@@ -1,4 +1,5 @@
 # Práctica 0
+Pulse el siguiente enlace para ir a los ficheros que hay en la práctica 0: [https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P0](https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P0)
 
 ## Portada
 ![](https://github.com/LourdesLozano/LTAW-Practicas/raw/main/P0/wiki/miportada.gif)
