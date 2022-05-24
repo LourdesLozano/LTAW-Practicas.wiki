@@ -19,7 +19,7 @@
 
 ### Paso 1: Descargamos los archivos de la práctica
 
-Descargaremos de la tienda que se encuentra en el siguiente enlace [https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P2](https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P1)
+Descargaremos de la tienda que se encuentra en el siguiente enlace [https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P1](https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P1)
 
 ### Paso 2: Lanzamos servidor web
 Abrimos un terminal y nos metemos en la carpeta donde se encuentren los archivos de la tienda que previamente hemos descargado. Ahora ejecutamos el siguiente comando: **node tienda.js**
