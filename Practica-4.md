@@ -23,7 +23,7 @@
 ## Manual de usuario
 
 ### Paso 1: Descargamos los archivos de la práctica
-Descargaremos de la tienda que se encuentra en el siguiente enlace [https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P3](https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P4) 
+Descargaremos de la tienda que se encuentra en el siguiente enlace [https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P4](https://github.com/LourdesLozano/LTAW-Practicas/tree/main/P4) 
 
 ### Paso 2: Descargamos los módulos que necesitamos para que funcione el chat.
 Mediante los siguientes comandos instalaremos los módulos:
